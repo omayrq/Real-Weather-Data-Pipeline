@@ -1,0 +1,6 @@
+curl -o monitoring/jmx_exporter.yml \
+  https://raw.githubusercontent.com/prometheus/jmx_exporter/main/example_configs/kafka-2_0_0.yml
+
+# Also download the javaagent jar
+curl -Lo monitoring/jmx_prometheus_javaagent-0.19.0.jar \
+  https://repo1.maven.org/maven2/io/prometheus/jmx/jmx_prometheus_javaagent/0.19.0/jmx_prometheus_javaagent-0.19.0.jar
